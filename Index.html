@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Analizador de Texto - Entrega</title>
+    <style>
+        body{font-family:Arial,Helvetica,sans-serif;margin:20px;background:#fafafa}
+        textarea{width:100%;height:160px;padding:10px;font-size:15px}
+        .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+        .card{background:#fff;padding:12px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+        button{padding:8px 12px;font-size:14px;cursor:pointer}
+        input[type="text"]{width:100%;padding:6px;font-size:14px}
+        #resultados{margin-top:14px;background:#fff;padding:12px;border-radius:8px;min-height:80px}
+    </style>
+</head>
+<body>
+
+<h1>Analizador de Texto (Entrega)</h1>
+
+<textarea id="texto_area" placeholder="Escribe o pega el texto aquí..."></textarea>
+
+<div class="grid">
+
+  <div class="card">
+    <button onclick="fn1_contarPalabras()">1. Contar palabras</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn2_contarPuntuacion()">2. Contar signos de puntuación</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn3_contarVocales()">3. Contar vocales</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn4_contarConsonantes()">4. Contar consonantes</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn5_contarDigitos()">5. Contar dígitos</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn6_palabrasMayusInicial()">6. Palabras con mayúscula inicial</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn7_palabrasMinusInicial()">7. Palabras con minúscula inicial</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn8_contarParrafos()">8. Contar párrafos</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn9_invertirTexto()">9. Invertir texto</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn10_contarCaracteres()">10. Contar todos los caracteres</button>
+  </div>
+
+  <div class="card">
+    <input type="text" id="input_buscar_palabra" placeholder="Palabra a buscar">
+    <button onclick="fn11_buscarPalabra()">11. Buscar palabra</button>
+  </div>
+
+  <div class="card">
+    <input type="text" id="input_contar_caracter" placeholder="Carácter a contar (uno)">
+    <button onclick="fn12_contarCaracter()">12. Contar carácter</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn13_contarPosPares()">13. Contar caracteres en posiciones pares</button>
+  </div>
+
+  <div class="card">
+    <button onclick="fn14_contarPosImpares()">14. Contar caracteres en posiciones impares</button>
+  </div>
+
+  <div class="card">
+    <input type="text" id="input_fragmento" placeholder="Fragmento a añadir">
+    <button onclick="fn15_anadirInicioFinal()">15. Añadir texto inicio / final</button>
+  </div>
+
+</div>
+
+<div id="resultados"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
